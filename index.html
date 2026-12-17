@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickFix Uganda | Book trusted services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">Q</span> QuickFix <b>Uganda</b></a>
+    <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#book">Book a service</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">RELIABLE HELP, RIGHT WHEN YOU NEED IT</p>
+        <h1>Find trusted help.<br><span>Get it fixed.</span></h1>
+        <p>Book skilled service providers around Kampala. Quick, simple and convenient.</p>
+        <a class="primary-btn" href="#book">Book a service</a>
+      </div>
+      <div class="hero-card">
+        <div class="hero-icon">🔧</div>
+        <h3>Local professionals</h3>
+        <p>Plumbing, electrical work, cleaning, repairs and more.</p>
+        <div class="mini-stats"><strong>Kampala first</strong><span>Expanding across Uganda</span></div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <p class="eyebrow">WHAT DO YOU NEED?</p>
+      <h2>Popular services</h2>
+      <div class="service-grid">
+        <button class="service" data-service="Plumbing"><span>🚿</span><b>Plumbing</b><small>Leaks, pipes and taps</small></button>
+        <button class="service" data-service="Electrical"><span>💡</span><b>Electrical</b><small>Wiring and installations</small></button>
+        <button class="service" data-service="Mechanic"><span>🚗</span><b>Mechanic</b><small>Vehicle repairs</small></button>
+        <button class="service" data-service="Cleaning"><span>🧹</span><b>Cleaning</b><small>Home and office cleaning</small></button>
+        <button class="service" data-service="Carpentry"><span>🪚</span><b>Carpentry</b><small>Furniture and woodwork</small></button>
+        <button class="service" data-service="Painting"><span>🖌️</span><b>Painting</b><small>Home and office painting</small></button>
+      </div>
+    </section>
+
+    <section id="how" class="how section">
+      <p class="eyebrow">SIMPLE AND CONVENIENT</p>
+      <h2>How QuickFix works</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Choose a service</h3><p>Select the kind of help you need.</p></article>
+        <article><span>02</span><h3>Send a booking</h3><p>Tell us your location and preferred time.</p></article>
+        <article><span>03</span><h3>Get connected</h3><p>A service provider can follow up with you.</p></article>
+      </div>
+    </section>
+
+    <section id="book" class="booking section">
+      <div><p class="eyebrow">LET'S GET IT SORTED</p><h2>Request a service</h2><p>Submit a request. This starter version shows a confirmation on this device; online booking storage and provider accounts will be added in the next development stage.</p></div>
+      <form id="booking-form">
+        <label>Your full name<input name="name" required placeholder="Enter your name"></label>
+        <label>Phone number<input name="phone" required type="tel" placeholder="+256..."></label>
+        <label>Service needed<select name="service" id="service-select" required><option value="">Choose a service</option><option>Plumbing</option><option>Electrical</option><option>Mechanic</option><option>Cleaning</option><option>Carpentry</option><option>Painting</option><option>Other</option></select></label>
+        <label>Area in Kampala<input name="area" required placeholder="e.g. Ntinda, Makindye, Kawempe"></label>
+        <label>Describe the problem<textarea name="details" rows="3" placeholder="Briefly describe the work needed"></textarea></label>
+        <button class="primary-btn" type="submit">Submit request</button>
+        <p id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">Q</span> QuickFix <b>Uganda</b></a><p>Connecting Uganda with trusted local services.</p><small>© 2026 QuickFix Uganda</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
